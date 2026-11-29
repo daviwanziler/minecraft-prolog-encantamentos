@@ -42,9 +42,9 @@ O sistema será desenvolvido com base no Minecraft Java Edition 26.3 (Wilderness
 
 ## 8. Integrantes
 
-Davi Wanziler
-Lucas
-Kaíque Silva
-Juan Moreira
-Vitor Leite
-Gustavo
+Davi Wanziler,
+Lucas,
+Kaíque Silva,
+Juan Moreira,
+Vitor Leite,
+Gustavo.
