@@ -462,6 +462,7 @@ incompativel(julgamento, ruina_dos_artropodes).
 % Incompatibilidades da Picareta
 
 incompativel(fortuna, toque_suave).
+incompativel(fortuna, remendo).
 
 % Incompatibilidades do Machado
 
