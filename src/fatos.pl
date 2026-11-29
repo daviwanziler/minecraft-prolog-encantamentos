@@ -14,7 +14,7 @@ encantamento(afiacao, 5).
 encantamento(julgamento, 5).
 encantamento(ruina_dos_artropodes, 5).
 encantamento(saque, 3).
-encantamento(repulsão, 2).
+encantamento(repulsao, 2).
 encantamento(aspecto_flamejante, 2).
 encantamento(varredura, 3).
 
@@ -140,7 +140,7 @@ encantamento(afiacao, 5).
 encantamento(julgamento, 5).
 encantamento(ruina_dos_artropodes, 5).
 encantamento(saque, 3).
-encantamento(repulsão, 2).
+encantamento(repulsao, 2).
 encantamento(aspecto_flamejante, 2).
 encantamento(impulso, 3).
 encantamento(inquebravel, 3).
@@ -177,7 +177,7 @@ livro_encantado(afiacao, 5).
 livro_encantado(julgamento, 5).
 livro_encantado(ruina_dos_artropodes, 5).
 livro_encantado(saque, 3).
-livro_encantado(repulsão, 2).
+livro_encantado(repulsao, 2).
 livro_encantado(soco, 2).
 livro_encantado(aspecto_flamejante, 2).
 livro_encantado(varredura, 3).
@@ -235,7 +235,7 @@ aplica_em(afiacao, espada).
 aplica_em(julgamento, espada).
 aplica_em(ruina_dos_artropodes, espada).
 aplica_em(saque, espada).
-aplica_em(repulsão, espada).
+aplica_em(repulsao, espada).
 aplica_em(aspecto_flamejante, espada).
 aplica_em(varredura, espada).
 aplica_em(inquebravel, espada).
@@ -364,7 +364,7 @@ aplica_em(afiacao, lanca).
 aplica_em(julgamento, lanca).
 aplica_em(ruina_dos_artropodes, lanca).
 aplica_em(saque, lanca).
-aplica_em(repulsão, lanca).
+aplica_em(repulsao, lanca).
 aplica_em(aspecto_flamejante, lanca).
 aplica_em(impulso, lanca).
 aplica_em(inquebravel, lanca).
@@ -401,7 +401,7 @@ aplica_em(afiacao, livro_encantado).
 aplica_em(julgamento, livro_encantado).
 aplica_em(ruina_dos_artropodes, livro_encantado).
 aplica_em(saque, livro_encantado).
-aplica_em(repulsão, livro_encantado).
+aplica_em(repulsao, livro_encantado).
 aplica_em(soco, livro_encantado).
 aplica_em(aspecto_flamejante, livro_encantado).
 aplica_em(varredura, livro_encantado).
