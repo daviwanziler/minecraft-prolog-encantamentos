@@ -211,6 +211,9 @@ livro_encantado(impulso_aquatico, 3).
 livro_encantado(canalizacao, 1).
 livro_encantado(sorte_do_mar, 3).
 livro_encantado(isca, 3).
+livro_encantado(recarga_rapida, 3).
+livro_encantado(perfuracao, 4).
+livro_encantado(multitiro, 1).
 
 % Besta
 
@@ -281,7 +284,7 @@ aplica_em(maldicao_do_desaparecimento, enxada).
 aplica_em(forca, arco).
 aplica_em(impacto,arco).
 aplica_em(chama,arco).
-apica_em(inquebravel,arco).
+aplica_em(inquebravel,arco).
 aplica_em(infinidade,arco).
 aplica_em(remendo,arco).
 aplica_em(maldicao_do_desaparecimento,arco)
@@ -411,6 +414,31 @@ aplica_em(infinidade, livro_encantado).
 aplica_em(carga_rapida, livro_encantado).
 aplica_em(disparo_multiplo, livro_encantado).
 aplica_em(perfuracao, livro_encantado).
+aplica_em(maldicao_da_ligacao, livro_encantado).
+aplica_em(protecao, livro_encantado).
+aplica_em(protecao_contra_fogo, livro_encantado).
+aplica_em(protecao_contra_explosoes, livro_encantado).
+aplica_em(protecao_contra_projeteis, livro_encantado).
+aplica_em(respiracao, livro_encantado).
+aplica_em(afinidade_aquatica, livro_encantado).
+aplica_em(queda_suave, livro_encantado).
+aplica_em(agilidade_aquatica, livro_encantado).
+aplica_em(caminhante_das_aguas, livro_encantado).
+aplica_em(velocidade_das_almas, livro_encantado).
+aplica_em(espinhos, livro_encantado).
+aplica_em(furtividade_rapida, livro_encantado).
+aplica_em(densidade, livro_encantado).
+aplica_em(violacao, livro_encantado).
+aplica_em(impacto_ventoso, livro_encantado).
+aplica_em(impulso, livro_encantado).
+aplica_em(empalamento, livro_encantado).
+aplica_em(lealdade, livro_encantado).
+aplica_em(impulso_aquatico, livro_encantado).
+aplica_em(canalizacao, livro_encantado).
+aplica_em(sorte_do_mar, livro_encantado).
+aplica_em(isca, livro_encantado).
+aplica_em(recarga_rapida, livro_encantado).
+aplica_em(multitiro, livro_encantado).
 
 % Besta
 
