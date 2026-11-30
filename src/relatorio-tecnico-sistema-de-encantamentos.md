@@ -4,6 +4,14 @@
 **Linguagem:** Prolog  
 **Arquivo analisado:** `src/fatos.pl`
 
+Integrantes
+Davi Wanziller, RA: 12726125215
+Gustavo Mendes de Faria - 12726144833
+Vitor Leite de Almeida - 1272618434
+Kaique silva alexandrino dos santos - 12726127589
+Lucas dos Santos Oliveira - 12726129758
+Juan Moreira de Magalhães Carvalho - 127261247005
+
 ## 1. Introdução
 
 Este relatório apresenta uma análise do arquivo `fatos.pl`, desenvolvido como parte do projeto Sistema Inteligente de Encantamentos do Minecraft. O projeto utiliza a linguagem Prolog para representar conhecimentos sobre os encantamentos presentes no jogo, permitindo armazenar informações e estabelecer relações entre encantamentos, níveis, equipamentos e incompatibilidades.
